@@ -27,13 +27,14 @@ window.PORTFOLIO_CONFIG = {
 
   // --- Profil principal / Main profile / Perfil principal ---
   profile: {
-    name: "Kader Diallo",
-    monogram: "K",
-    email: "bonjour@kaderdiallo.dev",
+    name: "Shekhmira",
+    monogram: "S",
+    email: "contact@shekhmira.dev",
     location: "Abidjan · Remote",
-    portrait: "assets/images/portrait.jpg",
+    portrait: "assets/images/shekhmira.jpg",
+    footerCredit: "Marie Prunelle Zakeï",
     socials: [
-      { label: "GitHub", url: "https://github.com/username" },
+      { label: "GitHub", url: "https://github.com/SEKHMIRA" },
       { label: "LinkedIn", url: "https://linkedin.com/in/username" },
       { label: "X / Twitter", url: "https://x.com/username" },
       { label: "Dribbble", url: "https://dribbble.com/username" },

@@ -204,7 +204,8 @@
 
     // Footer
     const year = new Date().getFullYear();
-    $('#footer-copy').textContent = `© ${year} ${p.name}`;
+    const credit = p.footerCredit ? ` · ${p.footerCredit}` : '';
+    $('#footer-copy').textContent = `© ${year} ${p.name}${credit}`;
 
     // Re-sync modal if open
     if (state.activeProjectIndex >= 0 && $('#project-modal').classList.contains('is-open')) {

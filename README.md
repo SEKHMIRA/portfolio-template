@@ -6,13 +6,13 @@ Un portfolio **moderne, élégant, rapide et ultra-simple à adapter**, conçu e
 
 ## Aperçu visuel / Visual Preview / Vista previa
 
-| Portrait (`3:4`) | 01 · Kora Pay (`4:3`) | 02 · Terra & Form (`4:3`) |
+| Shekhmira (`3:4`) | Portrait studio (`3:4`) | 01 · Kora Pay (`4:3`) |
 | :---: | :---: | :---: |
-| ![Portrait studio](assets/images/portrait.jpg) | ![Kora Pay](assets/images/project-kora.jpg) | ![Terra & Form](assets/images/project-terra.jpg) |
+| ![Shekhmira](assets/images/shekhmira.jpg) | ![Portrait studio](assets/images/portrait.jpg) | ![Kora Pay](assets/images/project-kora.jpg) |
 
-| 03 · TerraLink Agro (`4:3`) | 04 · Voya Mobility (`4:3`) |
-| :---: | :---: |
-| ![TerraLink Agro](assets/images/project-terralink.jpg) | ![Voya Mobility](assets/images/project-voya.jpg) |
+| 02 · Terra & Form (`4:3`) | 03 · TerraLink Agro (`4:3`) | 04 · Voya Mobility (`4:3`) |
+| :---: | :---: | :---: |
+| ![Terra & Form](assets/images/project-terra.jpg) | ![TerraLink Agro](assets/images/project-terralink.jpg) | ![Voya Mobility](assets/images/project-voya.jpg) |
 
 ---
 

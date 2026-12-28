@@ -31,7 +31,7 @@ Le formulaire fonctionne dès maintenant avec un repli automatique vers `mailto:
 
 ### 4. Checklist Avant Publication GitHub
 - [ ] Remplacer `username` dans tous les liens GitHub, LinkedIn, X et Dribbble de `config.js`.
-- [ ] Remplacer l'adresse e-mail `bonjour@kaderdiallo.dev` par la vôtre.
+- [ ] Remplacer l'adresse e-mail `contact@shekhmira.dev` par la vôtre.
 - [ ] Remplacer `assets/images/portrait.jpg` (idéalement 720×960 px, < 200 Ko) et les visuels projets (1152×864 px, < 250 Ko).
 - [ ] Mettre à jour la balise `og:image` dans `index.html` avec l'URL complète de votre site déployé pour de beaux aperçus sur LinkedIn/WhatsApp.
 - [ ] Vérifier le rendu sur mobile (375 px) et tablette (768 px), en mode clair **et** en mode sombre.
