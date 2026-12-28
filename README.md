@@ -4,7 +4,15 @@ Un portfolio **moderne, élégant, rapide et ultra-simple à adapter**, conçu e
 
 > **Languages / Idiomas :** [Français](#-français) · [English](#-english) · [Español](#-español)
 
-![Aperçu du projet Kora Pay](assets/images/project-kora.jpg)
+## Aperçu visuel / Visual Preview / Vista previa
+
+| Portrait (`3:4`) | 01 · Kora Pay (`4:3`) | 02 · Terra & Form (`4:3`) |
+| :---: | :---: | :---: |
+| ![Portrait studio](assets/images/portrait.jpg) | ![Kora Pay](assets/images/project-kora.jpg) | ![Terra & Form](assets/images/project-terra.jpg) |
+
+| 03 · TerraLink Agro (`4:3`) | 04 · Voya Mobility (`4:3`) |
+| :---: | :---: |
+| ![TerraLink Agro](assets/images/project-terralink.jpg) | ![Voya Mobility](assets/images/project-voya.jpg) |
 
 ---
 
