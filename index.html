@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light" data-accent="terracotta">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kader Diallo — Creative Developer &amp; Product Designer</title>
+  <meta name="description" content="Portfolio template multilingue (FR / EN / ES), rapide, élégant et facile à adapter pour développeurs, designers et créatifs." />
+  <meta name="author" content="Kader Diallo" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Kader Diallo — Creative Developer &amp; Product Designer" />
+  <meta property="og:description" content="Portfolio éditorial moderne, personnalisable en un seul fichier et prêt pour GitHub Pages." />
+  <meta property="og:image" content="assets/images/project-kora.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#f8f5f0" id="theme-color-meta" />
+
+  <!-- Minimal inline SVG favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c4562d'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia, serif' font-style='italic' font-size='32' fill='%23fbf8f3'%3EK%3C/text%3E%3C/svg%3E" />
+
+  <!-- Curated Google Fonts: Fraunces (display serif), Plus Jakarta Sans (UI/body), JetBrains Mono (indices) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle tactile paper grain overlay (pure aesthetic texture, non-interactive) -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Skip link for keyboard accessibility -->
+  <a href="#main-content" class="skip-link" id="skip-link">Aller au contenu principal</a>
+
+  <!-- Site Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-link" aria-label="Accueil">
+        <span class="brand-mark" id="brand-mark">K</span>
+        <span class="brand-name" id="brand-name">Kader Diallo</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
+        <a href="#projects" class="nav-link" data-i18n="nav.projects">Projets</a>
+        <a href="#about" class="nav-link" data-i18n="nav.about">À propos</a>
+        <a href="#experience" class="nav-link" data-i18n="nav.experience">Parcours</a>
+        <a href="#recommendations" class="nav-link" data-i18n="nav.recommendations">Avis</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Language Switcher FR / EN / ES -->
+        <div class="lang-switch" role="group" aria-label="Langue">
+          <button type="button" class="lang-btn is-active" data-lang="fr" id="lang-fr" aria-pressed="true">FR</button>
+          <button type="button" class="lang-btn" data-lang="en" id="lang-en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="es" id="lang-es" aria-pressed="false">ES</button>
+        </div>
+
+        <!-- Theme Toggle -->
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Changer de thème" title="Changer de thème">
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Quick Customize Template Button -->
+        <button type="button" class="icon-btn customize-trigger" id="customize-open" aria-label="Personnaliser ce template" title="Personnaliser ce template">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="21" x2="4" y2="14"></line>
+            <line x1="4" y1="10" x2="4" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="12"></line>
+            <line x1="12" y1="8" x2="12" y2="3"></line>
+            <line x1="20" y1="21" x2="20" y2="16"></line>
+            <line x1="20" y1="12" x2="20" y2="3"></line>
+            <line x1="2" y1="14" x2="6" y2="14"></line>
+            <line x1="10" y1="8" x2="14" y2="8"></line>
+            <line x1="18" y1="16" x2="22" y2="16"></line>
+          </svg>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg class="icon-menu" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <svg class="icon-close" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="5" y1="5" x2="19" y2="19"></line>
+            <line x1="19" y1="5" x2="5" y2="19"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <nav class="mobile-nav" aria-label="Navigation mobile">
+        <a href="#projects" class="mobile-nav-link" data-i18n="nav.projects">Projets</a>
+        <a href="#about" class="mobile-nav-link" data-i18n="nav.about">À propos</a>
+        <a href="#experience" class="mobile-nav-link" data-i18n="nav.experience">Parcours</a>
+        <a href="#recommendations" class="mobile-nav-link" data-i18n="nav.recommendations">Avis</a>
+        <a href="#contact" class="mobile-nav-link" data-i18n="nav.contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="hero-eyebrow" id="hero-eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="hero-availability">Disponible pour de nouveaux projets · 2026</span>
+          </p>
+
+          <h1 class="hero-title" id="hero-title">
+            Je conçois des produits numériques <em>clairs</em> et durables.
+          </h1>
+
+          <p class="hero-subtitle" id="hero-subtitle"></p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" id="hero-cta-primary">
+              <span data-i18n="hero.ctaPrimary">Voir les projets</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary" id="hero-cta-secondary" data-i18n="hero.ctaSecondary">Me contacter</a>
+          </div>
+
+          <dl class="hero-metrics" id="hero-metrics" aria-label="Repères clés"></dl>
+        </div>
+
+        <figure class="hero-media reveal reveal-delay">
+          <div class="portrait-frame">
+            <img id="hero-portrait" src="assets/images/portrait.jpg" alt="Portrait studio" width="720" height="960" />
+          </div>
+          <figcaption class="portrait-caption">
+            <span id="hero-location" class="mono">Abidjan · Remote</span>
+            <span id="hero-role-caption">Product Design &amp; Engineering</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-title-group">
+            <span class="section-index mono">01</span>
+            <h2 class="section-title" data-i18n="projects.title">Projets sélectionnés</h2>
+          </div>
+          <div class="filter-bar" id="project-filters" role="tablist" aria-label="Filtrer les projets"></div>
+        </div>
+
+        <p class="section-lead reveal" data-i18n="projects.subtitle"></p>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- About & Capabilities Section -->
+    <section class="section section-tinted" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-title-group">
+            <span class="section-index mono">02</span>
+            <h2 class="section-title" data-i18n="about.title">À propos &amp; expertises</h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <p class="about-statement" id="about-statement"></p>
+            <p class="about-body" id="about-body"></p>
+            <div class="about-actions">
+              <button type="button" class="btn btn-secondary" id="about-customize-btn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 20h9"></path>
+                  <path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4 12.5-12.5z"></path>
+                </svg>
+                <span data-i18n="about.adaptCta">Adapter ce portfolio en 1 clic</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="capabilities-list reveal reveal-delay" id="capabilities-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-title-group">
+            <span class="section-index mono">03</span>
+            <h2 class="section-title" data-i18n="experience.title">Parcours &amp; expériences</h2>
+          </div>
+        </div>
+
+        <div class="timeline" id="experience-list"></div>
+      </div>
+    </section>
+
+    <!-- Recommendations / Testimonials Section -->
+    <section class="section section-tinted" id="recommendations">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-title-group">
+            <span class="section-index mono">04</span>
+            <h2 class="section-title" data-i18n="recommendations.title">Recommandations</h2>
+          </div>
+        </div>
+        <p class="section-lead reveal" data-i18n="recommendations.subtitle"></p>
+
+        <div class="recommendations-grid" id="recommendations-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <span class="section-index mono">05</span>
+            <h2 class="contact-title" id="contact-title" data-i18n="contact.title">Construisons quelque chose de mémorable.</h2>
+            <p class="contact-lead" id="contact-lead" data-i18n="contact.subtitle"></p>
+
+            <div class="email-copy-row">
+              <a id="contact-email-link" href="mailto:bonjour@exemple.com" class="contact-email">bonjour@exemple.com</a>
+              <button type="button" class="copy-btn" id="copy-email-btn" aria-label="Copier l'email">
+                <svg class="icon-copy" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span id="copy-email-label" data-i18n="contact.copy">Copier</span>
+              </button>
+            </div>
+
+            <div class="social-links" id="social-links" aria-label="Réseaux sociaux"></div>
+          </div>
+
+          <form class="contact-form reveal reveal-delay" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="input-name" data-i18n="contact.form.name">Nom complet</label>
+                <input type="text" id="input-name" name="name" required autocomplete="name" />
+              </div>
+              <div class="field">
+                <label for="input-email" data-i18n="contact.form.email">Adresse e-mail</label>
+                <input type="email" id="input-email" name="email" required autocomplete="email" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="input-subject" data-i18n="contact.form.subject">Sujet du projet</label>
+              <input type="text" id="input-subject" name="subject" />
+            </div>
+
+            <div class="field">
+              <label for="input-message" data-i18n="contact.form.message">Message</label>
+              <textarea id="input-message" name="message" rows="5" required></textarea>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary" id="contact-submit">
+                <span data-i18n="contact.form.send">Envoyer le message</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy" id="footer-copy">© 2026 Kader Diallo</p>
+
+      <div class="footer-links">
+        <button type="button" class="footer-link-btn" id="footer-customize-btn" data-i18n="footer.customize">Personnaliser</button>
+        <a href="RECOMMANDATIONS.md" class="footer-link" data-i18n="footer.guide">Guide &amp; Recommandations</a>
+        <a href="#top" class="footer-link" data-i18n="footer.backToTop">Haut de page ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Fermer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-media">
+        <img id="modal-image" src="" alt="" />
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-meta-row">
+          <span class="mono" id="modal-index">01</span>
+          <span class="modal-dot" aria-hidden="true">·</span>
+          <span id="modal-category"></span>
+          <span class="modal-dot" aria-hidden="true">·</span>
+          <span class="mono" id="modal-year"></span>
+        </div>
+
+        <h3 class="modal-title" id="modal-title"></h3>
+        <p class="modal-summary" id="modal-summary"></p>
+
+        <dl class="modal-facts" id="modal-facts"></dl>
+
+        <div class="modal-story" id="modal-story"></div>
+
+        <div class="modal-tags" id="modal-tags"></div>
+
+        <div class="modal-actions" id="modal-actions"></div>
+
+        <div class="modal-nav">
+          <button type="button" class="modal-nav-btn" id="modal-prev">← <span data-i18n="modal.prev">Projet précédent</span></button>
+          <button type="button" class="modal-nav-btn" id="modal-next"><span data-i18n="modal.next">Projet suivant</span> →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Template Customizer Drawer -->
+  <div class="drawer-backdrop" id="customizer-drawer" role="dialog" aria-modal="true" aria-labelledby="customizer-title" aria-hidden="true">
+    <aside class="customizer-panel">
+      <div class="customizer-header">
+        <div>
+          <p class="mono customizer-kicker">config.js</p>
+          <h3 id="customizer-title" data-i18n="customizer.title">Adapter ce portfolio</h3>
+        </div>
+        <button type="button" class="icon-btn" id="customizer-close" aria-label="Fermer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <p class="customizer-desc" data-i18n="customizer.desc"></p>
+
+      <div class="customizer-fields">
+        <div class="field">
+          <label for="cust-name" data-i18n="customizer.name">Nom complet</label>
+          <input type="text" id="cust-name" />
+        </div>
+        <div class="field">
+          <label for="cust-email" data-i18n="customizer.email">Email de contact</label>
+          <input type="email" id="cust-email" />
+        </div>
+        <div class="field">
+          <label for="cust-location" data-i18n="customizer.location">Ville / Zone</label>
+          <input type="text" id="cust-location" />
+        </div>
+        <div class="field">
+          <label for="cust-lang" data-i18n="customizer.defaultLang">Langue par défaut</label>
+          <select id="cust-lang">
+            <option value="fr">Français (FR)</option>
+            <option value="en">English (EN)</option>
+            <option value="es">Español (ES)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <span class="field-label" data-i18n="customizer.accent">Palette d'accent</span>
+          <div class="accent-swatches" id="accent-swatches" role="radiogroup" aria-label="Couleur d'accent">
+            <button type="button" class="swatch is-active" data-accent="terracotta" title="Terracotta" aria-label="Terracotta"></button>
+            <button type="button" class="swatch" data-accent="forest" title="Forest" aria-label="Forest"></button>
+            <button type="button" class="swatch" data-accent="cobalt" title="Cobalt" aria-label="Cobalt"></button>
+            <button type="button" class="swatch" data-accent="amber" title="Amber" aria-label="Amber"></button>
+            <button type="button" class="swatch" data-accent="espresso" title="Espresso" aria-label="Espresso"></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="customizer-actions">
+        <button type="button" class="btn btn-primary btn-full" id="download-config-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span data-i18n="customizer.download">Télécharger config.js</span>
+        </button>
+        <button type="button" class="btn btn-ghost btn-full" id="reset-config-btn" data-i18n="customizer.reset">Réinitialiser l'aperçu</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Single-file config (easy to edit directly!) + rendering engine -->
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
